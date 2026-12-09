@@ -39,10 +39,10 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=DanielEstocado&theme=monokai&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats"/>
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=DanielEstocado&theme=monokai&show_icons=true&hide_border=false&include_all_commits=false" alt="GitHub Stats"/>
     </td>
     <td style="padding-left: 20px;">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielEstocado&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" width="350" alt="Top Languages"/>
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DanielEstocado&theme=dark&hide_border=false&layout=compact" width="350" alt="Top Languages"/>
     </td>
   </tr>
 </table>
@@ -56,9 +56,9 @@
   -->
 </br>
 
-<h1 align="center">🏆 GitHub Trophies</h1>
+<h1 align="center">🔥 GitHub Streak</h1>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DanielEstocado&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=DanielEstocado&theme=radical" alt="GitHub Streak" />
 </p>
 
 
@@ -80,4 +80,3 @@
 
 
 [![](https://visitcount.itsvg.in/api?id=DanielEstocado&icon=0&color=0)](https://visitcount.itsvg.in)
-
