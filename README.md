@@ -39,7 +39,7 @@
 <table align="center">
   <tr>
     <td>
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=DanielEstocado&theme=monokai&show_icons=true&hide_border=false&include_all_commits=false" alt="GitHub Stats"/>
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=DanielEstocado&theme=monokai&show_icons=true&hide_border=false&include_all_commits=true" alt="GitHub Stats"/>
     </td>
     <td style="padding-left: 20px;">
       <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DanielEstocado&theme=dark&hide_border=false&layout=compact" width="350" alt="Top Languages"/>
