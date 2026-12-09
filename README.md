@@ -1,74 +1,83 @@
-<h1 >Hi, I'm Daniel 👋</h1>
-<h3 >A passionate entry-level fullstack developer from Cavite, Philippines</h3>
+<div align="center">
 
-</br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3d59a1&height=180&section=header&text=Hi,%20I'm%20Daniel%20👋&fontSize=42&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=Full-stack%20Developer%20·%20Cavite,%20Philippines&descAlignY=58&descSize=16" width="100%" alt="Header"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=500&lines=Building+web+and+mobile+apps;React+%C2%B7+React+Native+%C2%B7+AdonisJS;Always+learning+something+new" alt="Typing SVG"/>
+
+<br/>
 
 ![](https://komarev.com/ghpvc/?username=DanielEstocado)
 
-</br>
-
-## 💫 About Me:
-
-- 🔭 I’m currently working at Jayreh IT Solutions
-
-- 🌱 I’m currently learning **React**
-
-- 🎓 I major in BS in Computer Science 
-
-- 🏫 I'm a graduate student at Cavite State University
-
-
-</br>
+</div>
 
 <!--
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/danielestocado639) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:estocado.daniel143@gmail.com) 
-</br>
+## 🌐 Socials
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/danielestocado639) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:estocado.daniel143@gmail.com)
 -->
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Quasar](https://img.shields.io/badge/Quasar-16B7FB?style=for-the-badge&logo=quasar&logoColor=black) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Clip Studio Paint](https://img.shields.io/badge/ClipStudioPaint-%23CFD3D3.svg?style=for-the-badge&logo=ClipStudioPaint&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white)
+## 💫 About Me
 
-</br>
+- 🔭 Full-stack developer at **Jayreh IT Solutions**
+- 📱 Building web and mobile apps with **React**, **React Native** and **AdonisJS**
+- 🎓 BS Computer Science graduate, **Cavite State University**
+- 🎨 Also into design and digital art
 
-<h1 align="center">📊 GitHub Stats</h1>
-<h3 align="center">I know it's not much yet. But I'll keep working on it.</h3>
-
-</br>
+## 💻 Tech Stack
 
 <table align="center">
   <tr>
-    <td>
-      <img src="https://daniel-readme-stats.vercel.app/api?username=DanielEstocado&theme=monokai&show_icons=true&hide_border=false&include_all_commits=true" alt="GitHub Stats"/>
-    </td>
-    <td style="padding-left: 20px;">
-      <img src="https://daniel-readme-stats.vercel.app/api/top-langs/?username=DanielEstocado&theme=dark&hide_border=false&layout=compact" width="350" alt="Top Languages"/>
-    </td>
+    <td align="center">🧠</td>
+    <td><img src="https://img.shields.io/badge/C%23-2b2b2b?style=flat&logo=dotnet&logoColor=A07CF0" alt="C#"/> <img src="https://img.shields.io/badge/C%2B%2B-2b2b2b?style=flat&logo=cplusplus&logoColor=00599C" alt="C++"/> <img src="https://img.shields.io/badge/Java-2b2b2b?style=flat&logo=openjdk&logoColor=ED8B00" alt="Java"/> <img src="https://img.shields.io/badge/Python-2b2b2b?style=flat&logo=python&logoColor=3776AB" alt="Python"/> <img src="https://img.shields.io/badge/PHP-2b2b2b?style=flat&logo=php&logoColor=777BB4" alt="PHP"/> <img src="https://img.shields.io/badge/Dart-2b2b2b?style=flat&logo=dart&logoColor=0175C2" alt="Dart"/> <img src="https://img.shields.io/badge/JavaScript-2b2b2b?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-2b2b2b?style=flat&logo=typescript&logoColor=3178C6" alt="TypeScript"/></td>
+  </tr>
+  <tr>
+    <td align="center">🎨</td>
+    <td><img src="https://img.shields.io/badge/HTML-2b2b2b?style=flat&logo=html5&logoColor=E34F26" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-2b2b2b?style=flat&logo=css&logoColor=1572B6" alt="CSS"/> <img src="https://img.shields.io/badge/React-2b2b2b?style=flat&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Vue.js-2b2b2b?style=flat&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js"/> <img src="https://img.shields.io/badge/Quasar-2b2b2b?style=flat&logo=quasar&logoColor=1976D2" alt="Quasar"/> <img src="https://img.shields.io/badge/Vite-2b2b2b?style=flat&logo=vite&logoColor=646CFF" alt="Vite"/> <img src="https://img.shields.io/badge/TailwindCSS-2b2b2b?style=flat&logo=tailwindcss&logoColor=06B6D4" alt="TailwindCSS"/> <img src="https://img.shields.io/badge/Bootstrap-2b2b2b?style=flat&logo=bootstrap&logoColor=7952B3" alt="Bootstrap"/> <img src="https://img.shields.io/badge/DaisyUI-2b2b2b?style=flat&logo=daisyui&logoColor=5A0EF8" alt="DaisyUI"/> <img src="https://img.shields.io/badge/shadcn%2Fui-2b2b2b?style=flat&logo=shadcnui&logoColor=FFFFFF" alt="shadcn/ui"/> <img src="https://img.shields.io/badge/Inertia-2b2b2b?style=flat&logo=inertia&logoColor=9553E9" alt="Inertia"/></td>
+  </tr>
+  <tr>
+    <td align="center">📱</td>
+    <td><img src="https://img.shields.io/badge/React%20Native-2b2b2b?style=flat&logo=react&logoColor=61DAFB" alt="React Native"/> <img src="https://img.shields.io/badge/Flutter-2b2b2b?style=flat&logo=flutter&logoColor=02569B" alt="Flutter"/> <img src="https://img.shields.io/badge/Expo-2b2b2b?style=flat&logo=expo&logoColor=FFFFFF" alt="Expo"/></td>
+  </tr>
+  <tr>
+    <td align="center">⚙️</td>
+    <td><img src="https://img.shields.io/badge/AdonisJS-2b2b2b?style=flat&logo=adonisjs&logoColor=8A7CFF" alt="AdonisJS"/> <img src="https://img.shields.io/badge/Laravel-2b2b2b?style=flat&logo=laravel&logoColor=FF2D20" alt="Laravel"/> <img src="https://img.shields.io/badge/Flask-2b2b2b?style=flat&logo=flask&logoColor=FFFFFF" alt="Flask"/></td>
+  </tr>
+  <tr>
+    <td align="center">🗄️</td>
+    <td><img src="https://img.shields.io/badge/MySQL-2b2b2b?style=flat&logo=mysql&logoColor=5D9BD5" alt="MySQL"/> <img src="https://img.shields.io/badge/SQLite-2b2b2b?style=flat&logo=sqlite&logoColor=44A8E0" alt="SQLite"/> <img src="https://img.shields.io/badge/Supabase-2b2b2b?style=flat&logo=supabase&logoColor=3ECF8E" alt="Supabase"/> <img src="https://img.shields.io/badge/Firebase-2b2b2b?style=flat&logo=firebase&logoColor=FFCA28" alt="Firebase"/></td>
+  </tr>
+  <tr>
+    <td align="center">☁️</td>
+    <td><img src="https://img.shields.io/badge/Vercel-2b2b2b?style=flat&logo=vercel&logoColor=FFFFFF" alt="Vercel"/> <img src="https://img.shields.io/badge/Netlify-2b2b2b?style=flat&logo=netlify&logoColor=00C7B7" alt="Netlify"/></td>
+  </tr>
+  <tr>
+    <td align="center">🛠️</td>
+    <td><img src="https://img.shields.io/badge/GitHub-2b2b2b?style=flat&logo=github&logoColor=FFFFFF" alt="GitHub"/> <img src="https://img.shields.io/badge/Claude%20Code-2b2b2b?style=flat&logo=claude&logoColor=D97757" alt="Claude Code"/></td>
+  </tr>
+  <tr>
+    <td align="center">✏️</td>
+    <td><img src="https://img.shields.io/badge/Figma-2b2b2b?style=flat&logo=figma&logoColor=F24E1E" alt="Figma"/> <img src="https://img.shields.io/badge/Canva-2b2b2b?style=flat&logo=canva&logoColor=00C4CC" alt="Canva"/> <img src="https://img.shields.io/badge/Dribbble-2b2b2b?style=flat&logo=dribbble&logoColor=EA4C89" alt="Dribbble"/> <img src="https://img.shields.io/badge/Blender-2b2b2b?style=flat&logo=blender&logoColor=F5792A" alt="Blender"/> <img src="https://img.shields.io/badge/Krita-2b2b2b?style=flat&logo=krita&logoColor=3BABFF" alt="Krita"/> <img src="https://img.shields.io/badge/Clip%20Studio%20Paint-2b2b2b?style=flat&logo=clipstudiopaint&logoColor=CFD3D3" alt="Clip Studio Paint"/></td>
   </tr>
 </table>
 
-<!--
-![](https://nirzak-streak-stats.vercel.app/?user=DanielEstocado&theme=dark&hide_border=false)<br/>
+## 📊 GitHub Stats
 
+<div align="center">
 
----
-[![](https://visitcount.itsvg.in/api?id=DanielEstocado&icon=0&color=0)](https://visitcount.itsvg.in)
-  -->
-</br>
+<img src="https://daniel-readme-stats.vercel.app/api?username=DanielEstocado&theme=tokyonight&hide_border=true&border_radius=10&show_icons=true&include_all_commits=true" height="170" alt="GitHub Stats"/>
+<img src="https://daniel-readme-stats.vercel.app/api/top-langs/?username=DanielEstocado&theme=tokyonight&hide_border=true&border_radius=10&layout=compact&langs_count=6" height="170" alt="Top Languages"/>
 
-<h1 align="center">🔥 GitHub Streak</h1>
-<p align="center">
-  <img src="https://daniel-readme-stats.vercel.app/api/streak?username=DanielEstocado&theme=radical" alt="GitHub Streak" />
-</p>
+<img src="https://daniel-readme-stats.vercel.app/api/streak?username=DanielEstocado&theme=tokyonight" alt="GitHub Streak"/>
 
+<sub><i>I know it's not much yet. But I'll keep working on it.</i></sub>
 
-</br>
+</div>
 
-<!-- ### ✍️ Random Dev Quote -->
+## ✍️ Random Dev Quote
+
 <table align="center">
   <tr>
     <td>
-      <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
+      <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
     </td>
     <td style="padding-left: 20px;">
       <img src="https://github.com/user-attachments/assets/b7c60b4c-0083-457d-9fcf-4bf2a066d99a" alt="Rick Astley" width="265"/>
@@ -76,7 +85,10 @@
   </tr>
 </table>
 
-</br>
-
+<div align="center">
 
 [![](https://visitcount.itsvg.in/api?id=DanielEstocado&icon=0&color=0)](https://visitcount.itsvg.in)
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,100:1a1b27&height=100&section=footer" width="100%" alt="Footer"/>
